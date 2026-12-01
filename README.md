@@ -8,6 +8,12 @@ shows up in upower, gnome settings > power, and anything else that reads
 > [!WARNING]
 > **this thing is vibecoded.** and only lightly tested. it might be a security threat.
 
+> [!NOTE]
+> **superseded by upstream.** these mice are handled by the in-kernel
+> `hid-pulsar` driver (`CONFIG_HID_PULSAR`), in-tree since linux 7.4; the
+> A9 Mini+ and the 8K dongle are supported as of 7.5. prefer that over this
+> module. it stays here for older kernels and as a reference for the protocol.
+
 ## supported devices
 
 compx / atk, usb vendor `0x373b`:
